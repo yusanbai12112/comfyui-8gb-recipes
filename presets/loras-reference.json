@@ -1,0 +1,3363 @@
+{
+  "total": 368,
+  "sizeGB": 75.39,
+  "note": "文件名可直接在 Civitai / HuggingFace / LiblibAI 搜索。本清单不含下载链接，请按文件名自行检索。",
+  "categories": {
+    "场景背景": [
+      {
+        "cat": "场景背景",
+        "code": "S01",
+        "zh": "Classroom of the Elite male character anime …",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Classroom_of_the_Elite_male_character_anime_style.safetensors",
+        "mb": 244
+      },
+      {
+        "cat": "场景背景",
+        "code": "S02",
+        "zh": "Abandoned Library style 101",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Abandoned_Library_style_101.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "场景背景",
+        "code": "S03",
+        "zh": "Abandoned dungeon anime Dark world PACK",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Abandoned_dungeon_anime_Dark_world_PACK.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "场景背景",
+        "code": "S04",
+        "zh": "Against Glass Prison Visit Jail Cell Visitor…",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Against_Glass_Prison_Visit_Jail_Cell_Visitor_Room_.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "场景背景",
+        "code": "S05",
+        "zh": "Classroom SDXL",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Classroom_SDXL.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "场景背景",
+        "code": "S06",
+        "zh": "Classroom for Heroes character pack Illustri…",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Classroom_for_Heroes_character_pack_Illustrious.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "场景背景",
+        "code": "S07",
+        "zh": "Colony drop Space station falling on the city",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Colony_drop_Space_station_falling_on_the_city.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "场景背景",
+        "code": "S08",
+        "zh": "Dead Space Suit",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Dead_Space_Suit.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "场景背景",
+        "code": "S09",
+        "zh": "Lost Ruins Heroine",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Lost_Ruins_Heroine.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "场景背景",
+        "code": "S10",
+        "zh": "Medieval prison warm anime",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Medieval_prison_warm_anime.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "场景背景",
+        "code": "S11",
+        "zh": "Modern Bathroom",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Modern_Bathroom.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "场景背景",
+        "code": "S12",
+        "zh": "Organic Sci Fi Interiors",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Organic_Sci_Fi_Interiors.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "场景背景",
+        "code": "S13",
+        "zh": "Prison of Eternal Sorrow Fantasy Fairy Tails…",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Prison_of_Eternal_Sorrow_Fantasy_Fairy_Tails_PACK.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "场景背景",
+        "code": "S14",
+        "zh": "Russian Bathhouse for Pony v2",
+        "desc": "",
+        "base": "Pony",
+        "file": "Russian_Bathhouse_for_Pony_v2.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "场景背景",
+        "code": "S15",
+        "zh": "SPACESTATION AND DEBRIS BY STX",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "SPACESTATION_AND_DEBRIS_BY_STX.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "场景背景",
+        "code": "S16",
+        "zh": "Spacesuit Tessa Murder Drones",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Spacesuit_Tessa_Murder_Drones.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "场景背景",
+        "code": "S17",
+        "zh": "fantasy world ponyxl",
+        "desc": "",
+        "base": "Pony",
+        "file": "fantasy_world_ponyxl.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "场景背景",
+        "code": "S18",
+        "zh": "Abandoned Asylum XL",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Abandoned_Asylum_XL.safetensors",
+        "mb": 163
+      },
+      {
+        "cat": "场景背景",
+        "code": "S19",
+        "zh": "love hotel bathroom sdxl",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "love_hotel_bathroom_sdxl.safetensors",
+        "mb": 127
+      },
+      {
+        "cat": "场景背景",
+        "code": "S20",
+        "zh": "Cithis from Dungeon Meshi Cospl",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "LoRA_illustriousXL_Cithis_from_Dungeon_Meshi_Cospl.safetensors",
+        "mb": 109
+      },
+      {
+        "cat": "场景背景",
+        "code": "S21",
+        "zh": "Falin Touden from Dungeon Meshi",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "LoRA_illustriousXL_Falin_Touden_from_Dungeon_Meshi.safetensors",
+        "mb": 109
+      },
+      {
+        "cat": "场景背景",
+        "code": "S22",
+        "zh": "Inutade from Dungeon Meshi Cosp",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "LoRA_illustriousXL_Inutade_from_Dungeon_Meshi_Cosp.safetensors",
+        "mb": 109
+      },
+      {
+        "cat": "场景背景",
+        "code": "S23",
+        "zh": "Pattadol from Dungeon Meshi Cha",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "LoRA_illustriousXL_Pattadol_from_Dungeon_Meshi_Cha.safetensors",
+        "mb": 109
+      },
+      {
+        "cat": "场景背景",
+        "code": "S24",
+        "zh": "Akane Tachibana Classroom of the elite",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Akane_Tachibana_Classroom_of_the_elite.safetensors",
+        "mb": 55
+      },
+      {
+        "cat": "场景背景",
+        "code": "S25",
+        "zh": "Arisu Sakayanagi Classroom of the elite",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Arisu_Sakayanagi_Classroom_of_the_elite.safetensors",
+        "mb": 55
+      },
+      {
+        "cat": "场景背景",
+        "code": "S26",
+        "zh": "Paramedic Dungeon Fighter Online SDXL LoRA I…",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Paramedic_Dungeon_Fighter_Online_SDXL_LoRA_Illustr.safetensors",
+        "mb": 55
+      },
+      {
+        "cat": "场景背景",
+        "code": "S27",
+        "zh": "Spectre Dungeon Fighter Online SDXL LoRA Ill…",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Spectre_Dungeon_Fighter_Online_SDXL_LoRA_Illustrio.safetensors",
+        "mb": 55
+      },
+      {
+        "cat": "场景背景",
+        "code": "S28",
+        "zh": "Thea Spy Classroom",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Thea_Spy_Classroom.safetensors",
+        "mb": 55
+      },
+      {
+        "cat": "场景背景",
+        "code": "S29",
+        "zh": "Alanya Ruins",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Alanya_Ruins.safetensors",
+        "mb": 28
+      },
+      {
+        "cat": "场景背景",
+        "code": "S30",
+        "zh": "onsen type2 anime multiple girls il animagine",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "onsen_type2_anime_multiple_girls_il_animagine.safetensors",
+        "mb": 28
+      },
+      {
+        "cat": "场景背景",
+        "code": "S31",
+        "zh": "Medieval Books IL SDXL",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Medieval_Books_IL_SDXL.safetensors",
+        "mb": 14
+      },
+      {
+        "cat": "场景背景",
+        "code": "S32",
+        "zh": "CG 背景 · 哥特",
+        "desc": "SDXL，触发词 cg background，画师 tag 驱动",
+        "base": "SDXL",
+        "file": "cgbackground.safetensors",
+        "mb": 81
+      }
+    ],
+    "服装材质": [
+      {
+        "cat": "服装材质",
+        "code": "O01",
+        "zh": "cat lingerie",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "cat_lingerie.safetensors",
+        "mb": 243
+      },
+      {
+        "cat": "服装材质",
+        "code": "O02",
+        "zh": "Bridal Cape v2",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Bridal_Cape_v2.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "服装材质",
+        "code": "O03",
+        "zh": "Femboy Lace Lingerie Latex LoRA",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Femboy_Lace_Lingerie_Latex_LoRA.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "服装材质",
+        "code": "O04",
+        "zh": "Clothing on Cupless bikini",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "LoRA_illustriousXL_Clothing_on_Cupless_bikini.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "服装材质",
+        "code": "O05",
+        "zh": "Clothing on Mummy",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "LoRA_illustriousXL_Clothing_on_Mummy.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "服装材质",
+        "code": "O06",
+        "zh": "Medieval Princess Dress",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Medieval_Princess_Dress.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "服装材质",
+        "code": "O07",
+        "zh": "SakimiChan 画风",
+        "desc": "顶流，柔和光晕＋细腻肌肤",
+        "base": "SDXL",
+        "file": "Sakimichan_Tifa_Nurse_Outfit_Cosplay.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "服装材质",
+        "code": "O08",
+        "zh": "Sexy Ghost Costume",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Sexy_Ghost_Costume.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "服装材质",
+        "code": "O09",
+        "zh": "a french latex maid",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "a_french_latex_maid.safetensors",
+        "mb": 164
+      },
+      {
+        "cat": "服装材质",
+        "code": "O10",
+        "zh": "tentacle tweak under clothes v3 illustrious-10",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "tentacle_tweak_under_clothes_v3_illustrious-10.safetensors",
+        "mb": 109
+      },
+      {
+        "cat": "服装材质",
+        "code": "O11",
+        "zh": "transparent wedding dress kinky wedding dres…",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "transparent_wedding_dress_kinky_wedding_dress_18_con.safetensors",
+        "mb": 109
+      },
+      {
+        "cat": "服装材质",
+        "code": "O12",
+        "zh": "virgin killer sweater",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "virgin_killer_sweater.safetensors",
+        "mb": 82
+      },
+      {
+        "cat": "服装材质",
+        "code": "O13",
+        "zh": "Mym Dragalia Lost SDXL LoRA 3 Outfits Pony D…",
+        "desc": "",
+        "base": "Pony",
+        "file": "Mym_Dragalia_Lost_SDXL_LoRA_3_Outfits_Pony_Diffusi.safetensors",
+        "mb": 55
+      },
+      {
+        "cat": "服装材质",
+        "code": "O14",
+        "zh": "Rhea Fire Emblem Three Houses SDXL LoRA 5 Ou…",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Rhea_Fire_Emblem_Three_Houses_SDXL_LoRA_5_Outfits_.safetensors",
+        "mb": 55
+      },
+      {
+        "cat": "服装材质",
+        "code": "O15",
+        "zh": "Royal Guard Alternate Costume Ragnarok Online",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Royal_Guard_Alternate_Costume_Ragnarok_Online.safetensors",
+        "mb": 55
+      },
+      {
+        "cat": "服装材质",
+        "code": "O16",
+        "zh": "Sandy Cheeks SpongeBob SquarePants 2 Outfits…",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Sandy_Cheeks_SpongeBob_SquarePants_2_Outfits_Illus.safetensors",
+        "mb": 55
+      },
+      {
+        "cat": "服装材质",
+        "code": "O17",
+        "zh": "Slime Suit (Illustrious+Pony)",
+        "desc": "",
+        "base": "Pony",
+        "file": "Slime_Suit_(Illustrious+Pony).safetensors",
+        "mb": 55
+      },
+      {
+        "cat": "服装材质",
+        "code": "O18",
+        "zh": "厚丝袜增强",
+        "desc": "不改变画风，只加厚裤袜，无触发词",
+        "base": "Illustrious",
+        "file": "thickpantyhose2XLNAI.safetensors",
+        "mb": 55
+      },
+      {
+        "cat": "服装材质",
+        "code": "O19",
+        "zh": "venus bikini pony",
+        "desc": "",
+        "base": "Pony",
+        "file": "venus_bikini_pony.safetensors",
+        "mb": 55
+      },
+      {
+        "cat": "服装材质",
+        "code": "O20",
+        "zh": "吊带袜天使画风",
+        "desc": "粗描边卡通，权重 0.65 才留色",
+        "base": "Illustrious",
+        "file": "panty_stocking_style-Illustrious.safetensors",
+        "mb": 53
+      },
+      {
+        "cat": "服装材质",
+        "code": "O21",
+        "zh": "latex hood flux illustrious ponyxl 1 5",
+        "desc": "",
+        "base": "Flux",
+        "file": "latex_hood_flux_illustrious_ponyxl_1_5.safetensors",
+        "mb": 50
+      },
+      {
+        "cat": "服装材质",
+        "code": "O22",
+        "zh": "bridal lingerie",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "bridal_lingerie.safetensors",
+        "mb": 49
+      },
+      {
+        "cat": "服装材质",
+        "code": "O23",
+        "zh": "Alpha White Slime Suit Eminence In Shadow",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Alpha_White_Slime_Suit_Eminence_In_Shadow.safetensors",
+        "mb": 28
+      },
+      {
+        "cat": "服装材质",
+        "code": "O24",
+        "zh": "Aurora White Slime Suit Eminence In Shadow",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Aurora_White_Slime_Suit_Eminence_In_Shadow.safetensors",
+        "mb": 28
+      },
+      {
+        "cat": "服装材质",
+        "code": "O25",
+        "zh": "Beta White Slime Suit Eminence In Shadow",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Beta_White_Slime_Suit_Eminence_In_Shadow.safetensors",
+        "mb": 28
+      },
+      {
+        "cat": "服装材质",
+        "code": "O26",
+        "zh": "Delta White Slime Suit Eminence In Shadow",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Delta_White_Slime_Suit_Eminence_In_Shadow.safetensors",
+        "mb": 28
+      },
+      {
+        "cat": "服装材质",
+        "code": "O27",
+        "zh": "Epsilon White Slime Suit Eminence In Shadow",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Epsilon_White_Slime_Suit_Eminence_In_Shadow.safetensors",
+        "mb": 28
+      },
+      {
+        "cat": "服装材质",
+        "code": "O28",
+        "zh": "Eta White Slime Suit Eminence In Shadow",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Eta_White_Slime_Suit_Eminence_In_Shadow.safetensors",
+        "mb": 28
+      },
+      {
+        "cat": "服装材质",
+        "code": "O29",
+        "zh": "Zeta White Slime Suit Eminence In Shadow",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Zeta_White_Slime_Suit_Eminence_In_Shadow.safetensors",
+        "mb": 28
+      },
+      {
+        "cat": "服装材质",
+        "code": "O30",
+        "zh": "内衣透出（Illustrious）",
+        "desc": "48MB 版，需配白衬衫+角色 LoRA",
+        "base": "SDXL",
+        "file": "bra_visible_ilxl.safetensors",
+        "mb": 49
+      },
+      {
+        "cat": "服装材质",
+        "code": "O31",
+        "zh": "内衣透出（SDXL）",
+        "desc": "218MB 官方版，2973 tensors，需配白衬衫",
+        "base": "SDXL",
+        "file": "bravisiblethroughclothes_XL_v1.safetensors",
+        "mb": 218
+      }
+    ],
+    "动物兽类": [
+      {
+        "cat": "动物兽类",
+        "code": "B01",
+        "zh": "野生兽类",
+        "desc": "通用野兽",
+        "base": "未知",
+        "file": "realistic-open-mouth-for-feral-animals.safetensors",
+        "mb": 342
+      },
+      {
+        "cat": "动物兽类",
+        "code": "B02",
+        "zh": "动物森友会·角色包",
+        "desc": "村民角色合集",
+        "base": "SDXL",
+        "file": "Animal Crossing Character pack.safetensors",
+        "mb": 244
+      },
+      {
+        "cat": "动物兽类",
+        "code": "B03",
+        "zh": "动物森友会 画风",
+        "desc": "圆润卡通",
+        "base": "SDXL",
+        "file": "Animal_Crossing_Style_-_Illustrious.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "动物兽类",
+        "code": "B04",
+        "zh": "野生猛禽",
+        "desc": "恐龙／猛禽",
+        "base": "SDXL",
+        "file": "Feral_Raptors_XL.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "动物兽类",
+        "code": "B05",
+        "zh": "兽人马阴茎",
+        "desc": "兽人化的马吊",
+        "base": "SDXL",
+        "file": "Furry_Equine_Penis_Horse_Cock_[Illustrious].safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "动物兽类",
+        "code": "B06",
+        "zh": "兽耳交",
+        "desc": "兽耳部位的特殊玩法",
+        "base": "SDXL",
+        "file": "HENTAI_Furry_Ear_Sex_Ear_Fuck_(Select_Stage_Before_Fuck_Cum_.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "动物兽类",
+        "code": "B07",
+        "zh": "兽人解剖·全",
+        "desc": "各种兽人生殖器形态",
+        "base": "SDXL",
+        "file": "furry-anatomy-options-il-nsfw.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "动物兽类",
+        "code": "B08",
+        "zh": "扶她马吊",
+        "desc": "扶她／兽人组合",
+        "base": "SDXL",
+        "file": "horse-cock-futanari-equine-penis-pony.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "动物兽类",
+        "code": "B09",
+        "zh": "阴茎遮眼",
+        "desc": "特殊构图",
+        "base": "SDXL",
+        "file": "penis-over-eyes-lora-pony-xl-illustrious.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "动物兽类",
+        "code": "B10",
+        "zh": "异形阴茎",
+        "desc": "非标准形态",
+        "base": "SDXL",
+        "file": "unusual penis.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "动物兽类",
+        "code": "B11",
+        "zh": "猪阴茎",
+        "desc": "猪的螺旋状生殖器",
+        "base": "SDXL",
+        "file": "[Pony _ Illustrious XL] Porcine Penis.safetensors",
+        "mb": 109
+      }
+    ],
+    "NSFW 行为": [
+      {
+        "cat": "NSFW 行为",
+        "code": "XB01",
+        "zh": "性暗示特写",
+        "desc": "放大局部的暗示性画面",
+        "base": "Flux",
+        "file": "focus-on-sexual-innuendo-nsfw-lora-redcraft-il-pony-flux.1.safetensors",
+        "mb": 1169
+      },
+      {
+        "cat": "NSFW 行为",
+        "code": "XB02",
+        "zh": "Fellatian Fellatio Monster Anteater Face PON…",
+        "desc": "",
+        "base": "Pony",
+        "file": "Fellatian_Fellatio_Monster_Anteater_Face_PONYXL.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "NSFW 行为",
+        "code": "XB03",
+        "zh": "武田弘光 画风",
+        "desc": "硬朗线条，男性身体画得实",
+        "base": "SDXL",
+        "file": "takeda-hiromitsu-style-illustrious-pony-1.5-goofy-ai.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "NSFW 行为",
+        "code": "XB04",
+        "zh": "pov-across-bed-bed-invitation-animaginexl-v3",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "pov-across-bed-bed-invitation-animaginexl-v3.safetensors",
+        "mb": 122
+      },
+      {
+        "cat": "NSFW 行为",
+        "code": "XB05",
+        "zh": "micro-panties-goofy-ai",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "micro-panties-goofy-ai.safetensors",
+        "mb": 109
+      },
+      {
+        "cat": "NSFW 行为",
+        "code": "XB06",
+        "zh": "public-exhibitionism-goofy-ai",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "public-exhibitionism-goofy-ai.safetensors",
+        "mb": 109
+      },
+      {
+        "cat": "NSFW 行为",
+        "code": "XB07",
+        "zh": "double-penetration-goofy-ai",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "double-penetration-goofy-ai.safetensors",
+        "mb": 81
+      },
+      {
+        "cat": "NSFW 行为",
+        "code": "XB08",
+        "zh": "fellajob-fellatio-paizuri-concept-goofy-ai",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "fellajob-fellatio-paizuri-concept-goofy-ai.safetensors",
+        "mb": 81
+      },
+      {
+        "cat": "NSFW 行为",
+        "code": "XB09",
+        "zh": "squatting-cowgirl-position-pony-1.5-goofy-ai",
+        "desc": "",
+        "base": "Pony",
+        "file": "squatting-cowgirl-position-pony-1.5-goofy-ai.safetensors",
+        "mb": 81
+      },
+      {
+        "cat": "NSFW 行为",
+        "code": "XB10",
+        "zh": "bed-invitation-pony-illustrious-noobvpred",
+        "desc": "",
+        "base": "NoobAI",
+        "file": "bed-invitation-pony-illustrious-noobvpred.safetensors",
+        "mb": 55
+      },
+      {
+        "cat": "NSFW 行为",
+        "code": "XB11",
+        "zh": "double-anal-goofy-ai",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "double-anal-goofy-ai.safetensors",
+        "mb": 55
+      },
+      {
+        "cat": "NSFW 行为",
+        "code": "XB12",
+        "zh": "face-sit-pov-goofy-ai",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "face-sit-pov-goofy-ai.safetensors",
+        "mb": 55
+      },
+      {
+        "cat": "NSFW 行为",
+        "code": "XB13",
+        "zh": "fisting-goofy-ai",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "fisting-goofy-ai.safetensors",
+        "mb": 55
+      },
+      {
+        "cat": "NSFW 行为",
+        "code": "XB14",
+        "zh": "bursting-breasts-goofy-ai",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "bursting-breasts-goofy-ai.safetensors",
+        "mb": 49
+      },
+      {
+        "cat": "NSFW 行为",
+        "code": "XB15",
+        "zh": "breasts-size-slider-for-illustrious-goofy-ai",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "breasts-size-slider-for-illustrious-goofy-ai.safetensors",
+        "mb": 8
+      },
+      {
+        "cat": "NSFW 行为",
+        "code": "XB16",
+        "zh": "nipple-size-slider-ilxl-pdxl-goofy-ai",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "nipple-size-slider-ilxl-pdxl-goofy-ai.safetensors",
+        "mb": 8
+      },
+      {
+        "cat": "NSFW 行为",
+        "code": "XB17",
+        "zh": "Bloodstained - XL",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Bloodstained_-_XL.safetensors",
+        "mb": 7
+      }
+    ],
+    "角色": [
+      {
+        "cat": "角色",
+        "code": "C01",
+        "zh": "初音未来",
+        "desc": "角色 LoRA，Illustrious",
+        "base": "SDXL",
+        "file": "MikuIllustrious1.safetensors",
+        "mb": 244
+      },
+      {
+        "cat": "角色",
+        "code": "C02",
+        "zh": "Cosplay on Baltimore",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Cosplay_on_Baltimore.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "角色",
+        "code": "C03",
+        "zh": "Cosplay on Lilith Darkstalkers",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "LoRA_illustriousXL_Cosplay_on_Lilith_Darkstalkers.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "角色",
+        "code": "C04",
+        "zh": "Kikyou from Blue Archive cospla",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "LoRA_illustriousXL_Kikyou_from_Blue_Archive_cospla.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "角色",
+        "code": "C05",
+        "zh": "Kirishima Romin from Yu Gi Oh C",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "LoRA_illustriousXL_Kirishima_Romin_from_Yu_Gi_Oh_C.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "角色",
+        "code": "C06",
+        "zh": "Martina from Dragon Quest 11 Co",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "LoRA_illustriousXL_Martina_from_Dragon_Quest_11_Co.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "角色",
+        "code": "C07",
+        "zh": "五条悟",
+        "desc": "咒术回战角色",
+        "base": "SDXL",
+        "file": "jjk_gojo.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "角色",
+        "code": "C08",
+        "zh": "Chihaya Anon ILXL",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Chihaya_Anon_ILXL.safetensors",
+        "mb": 193
+      },
+      {
+        "cat": "角色",
+        "code": "C09",
+        "zh": "Shiina Taki ILXL",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Shiina_Taki_ILXL.safetensors",
+        "mb": 193
+      },
+      {
+        "cat": "角色",
+        "code": "C10",
+        "zh": "【miratsu】小楠酿武器库 v1.5 noob1",
+        "desc": "",
+        "base": "NoobAI",
+        "file": "【miratsu】小楠酿武器库_v1.5_noob1.safetensors",
+        "mb": 193
+      },
+      {
+        "cat": "角色",
+        "code": "C11",
+        "zh": "【万物皆可doro】粉狗表情大头 doro~ v1.0",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "【万物皆可doro】粉狗表情大头 doro~_v1.0.safetensors",
+        "mb": 193
+      },
+      {
+        "cat": "角色",
+        "code": "C12",
+        "zh": "表情包【Meme Maker】哈气 haqi v1.0",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "表情包【Meme_Maker】哈气_haqi_v1.0.safetensors",
+        "mb": 193
+      },
+      {
+        "cat": "角色",
+        "code": "C13",
+        "zh": "Blanc Fortune Express from NIKK",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "LoRA_illustriousXL_Blanc_Fortune_Express_from_NIKK.safetensors",
+        "mb": 109
+      },
+      {
+        "cat": "角色",
+        "code": "C14",
+        "zh": "Krall from Himesama Goumon no J",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "LoRA_illustriousXL_Krall_from_Himesama_Goumon_no_J.safetensors",
+        "mb": 109
+      },
+      {
+        "cat": "角色",
+        "code": "C15",
+        "zh": "Nefer from Genshin impact Cospl",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "LoRA_illustriousXL_Nefer_from_Genshin_impact_Cospl.safetensors",
+        "mb": 109
+      },
+      {
+        "cat": "角色",
+        "code": "C16",
+        "zh": "Nora from Toaru Ossan no VRMMO",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "LoRA_illustriousXL_Nora_from_Toaru_Ossan_no_VRMMO_.safetensors",
+        "mb": 109
+      },
+      {
+        "cat": "角色",
+        "code": "C17",
+        "zh": "Regensburg from Azur Lane Cospl",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "LoRA_illustriousXL_Regensburg_from_Azur_Lane_Cospl.safetensors",
+        "mb": 109
+      },
+      {
+        "cat": "角色",
+        "code": "C18",
+        "zh": "Signora from Genshin Impact Cos",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "LoRA_illustriousXL_Signora_from_Genshin_Impact_Cos.safetensors",
+        "mb": 109
+      },
+      {
+        "cat": "角色",
+        "code": "C19",
+        "zh": "owpens from Azur Lane Cosplay C",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "LoRA_illustriousXL_owpens_from_Azur_Lane_Cosplay_C.safetensors",
+        "mb": 109
+      },
+      {
+        "cat": "角色",
+        "code": "C20",
+        "zh": "铸币大头 V1",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "铸币大头_V1.safetensors",
+        "mb": 81
+      },
+      {
+        "cat": "角色",
+        "code": "C21",
+        "zh": "MUTSUMI ILXL",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "MUTSUMI_ILXL.safetensors",
+        "mb": 67
+      },
+      {
+        "cat": "角色",
+        "code": "C22",
+        "zh": "Ebiblue Gesugao ILXL",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Ebiblue_Gesugao_ILXL.safetensors",
+        "mb": 55
+      },
+      {
+        "cat": "角色",
+        "code": "C23",
+        "zh": "MYGO Soyo PonyXL",
+        "desc": "",
+        "base": "Pony",
+        "file": "MYGO_Soyo_PonyXL.safetensors",
+        "mb": 48
+      },
+      {
+        "cat": "角色",
+        "code": "C24",
+        "zh": "SOYO ILXL",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "SOYO_ILXL.safetensors",
+        "mb": 41
+      },
+      {
+        "cat": "角色",
+        "code": "C25",
+        "zh": "星铁表情包画风 v1.0",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "星铁表情包画风_v1.0.safetensors",
+        "mb": 41
+      },
+      {
+        "cat": "角色",
+        "code": "C26",
+        "zh": "Demonic Alpha Eminence in Shadow Master of G…",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Demonic_Alpha_Eminence_in_Shadow_Master_of_Garden.safetensors",
+        "mb": 28
+      },
+      {
+        "cat": "角色",
+        "code": "C27",
+        "zh": "初音未来",
+        "desc": "角色 LoRA",
+        "base": "滑块/极小",
+        "file": "Miku_wang.safetensors",
+        "mb": 22
+      },
+      {
+        "cat": "角色",
+        "code": "C28",
+        "zh": "初音未来",
+        "desc": "角色 LoRA",
+        "base": "SD1.5",
+        "file": "Miku_wang_conv.safetensors",
+        "mb": 22
+      },
+      {
+        "cat": "角色",
+        "code": "C29",
+        "zh": "初音未来",
+        "desc": "角色 LoRA",
+        "base": "滑块/极小",
+        "file": "Miku_z412_sdxl.safetensors",
+        "mb": 22
+      },
+      {
+        "cat": "角色",
+        "code": "C30",
+        "zh": "初音未来",
+        "desc": "角色 LoRA",
+        "base": "SD1.5",
+        "file": "Miku_z412_sdxl_conv.safetensors",
+        "mb": 22
+      },
+      {
+        "cat": "角色",
+        "code": "C31",
+        "zh": "MyGO 七人",
+        "desc": "SDXL，chihaya anon 等 7 个角色",
+        "base": "SDXL",
+        "file": "MyGo_IlluXL.safetensors",
+        "mb": 163
+      },
+      {
+        "cat": "角色",
+        "code": "C32",
+        "zh": "AI 娘合集（Anima）",
+        "desc": "anima 2.9B，deepseek/claude/gpt/gemini/kimi/glm/qwen/grok",
+        "base": "Anima",
+        "file": "aigirls_anima.safetensors",
+        "mb": 397
+      },
+      {
+        "cat": "角色",
+        "code": "C33",
+        "zh": "AI 娘合集（Krea2）",
+        "desc": "krea2 架构，8 个 AI 拟人",
+        "base": "Krea2",
+        "file": "aigirls_krea2.safetensors",
+        "mb": 671
+      }
+    ],
+    "NSFW 器官": [
+      {
+        "cat": "NSFW 器官",
+        "code": "XP01",
+        "zh": "multiview-of-licking-penis",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "multiview-of-licking-penis.safetensors",
+        "mb": 224
+      },
+      {
+        "cat": "NSFW 器官",
+        "code": "XP02",
+        "zh": "knotting-tugging-dog-dildo-penis-concept-ver…",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "knotting-tugging-dog-dildo-penis-concept-version-illustrio.safetensors",
+        "mb": 222
+      },
+      {
+        "cat": "NSFW 器官",
+        "code": "XP03",
+        "zh": "Fairy Fleshlight",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Fairy_Fleshlight.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "NSFW 器官",
+        "code": "XP04",
+        "zh": "Illustrious Ver stationary restraints Sex Ma…",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Illustrious_Ver_stationary_restraints_Sex_Machines.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "NSFW 器官",
+        "code": "XP05",
+        "zh": "Unbirth",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Unbirth.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "NSFW 器官",
+        "code": "XP06",
+        "zh": "受孕",
+        "desc": "射入受孕的意象",
+        "base": "SDXL",
+        "file": "fertilization-concept.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "NSFW 器官",
+        "code": "XP07",
+        "zh": "penis-on-cheek-lora-ponyxl-illustrious",
+        "desc": "",
+        "base": "Pony",
+        "file": "penis-on-cheek-lora-ponyxl-illustrious.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "NSFW 器官",
+        "code": "XP08",
+        "zh": "penis-real-diffusion-illustrious-lora-realis…",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "penis-real-diffusion-illustrious-lora-realistic.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "NSFW 器官",
+        "code": "XP09",
+        "zh": "ponyxl-ilxl-pull-out-penis-cumtrail",
+        "desc": "",
+        "base": "Pony",
+        "file": "ponyxl-ilxl-pull-out-penis-cumtrail.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "NSFW 器官",
+        "code": "XP10",
+        "zh": "stationary restraints Sex Machines Concept",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "stationary_restraints_Sex_Machines_Concept.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "NSFW 器官",
+        "code": "XP11",
+        "zh": "Sex modification(in petri dish)",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Sex_modification(in_petri_dish).safetensors",
+        "mb": 163
+      },
+      {
+        "cat": "NSFW 器官",
+        "code": "XP12",
+        "zh": "diphallism-two-cocks-anima-illustrious-sd-1.…",
+        "desc": "",
+        "base": "Pony",
+        "file": "diphallism-two-cocks-anima-illustrious-sd-1.5-pony.safetensors",
+        "mb": 109
+      },
+      {
+        "cat": "NSFW 器官",
+        "code": "XP13",
+        "zh": "monster on body C iLL",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "monster_on_body_C_iLL.safetensors",
+        "mb": 109
+      },
+      {
+        "cat": "NSFW 器官",
+        "code": "XP14",
+        "zh": "hyper-gape-sd1.5-pony-goofy-ai",
+        "desc": "",
+        "base": "Pony",
+        "file": "hyper-gape-sd1.5-pony-goofy-ai.safetensors",
+        "mb": 81
+      },
+      {
+        "cat": "NSFW 器官",
+        "code": "XP15",
+        "zh": "large-gigantic-penis-pony-goofy-ai",
+        "desc": "",
+        "base": "Pony",
+        "file": "large-gigantic-penis-pony-goofy-ai.safetensors",
+        "mb": 81
+      },
+      {
+        "cat": "NSFW 器官",
+        "code": "XP16",
+        "zh": "Concept Bloody Personas",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Concept_Bloody_Personas.safetensors",
+        "mb": 47
+      },
+      {
+        "cat": "NSFW 器官",
+        "code": "XP17",
+        "zh": "【Illustrious】触手とモンスター (tentacles & monster)",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "【Illustrious】触手とモンスター_(tentacles_&_monster).safetensors",
+        "mb": 28
+      },
+      {
+        "cat": "NSFW 器官",
+        "code": "XP18",
+        "zh": "penis-size-slider-pony-illustrious",
+        "desc": "",
+        "base": "Pony",
+        "file": "penis-size-slider-pony-illustrious.safetensors",
+        "mb": 8
+      }
+    ],
+    "增强工具": [
+      {
+        "cat": "增强工具",
+        "code": "E01",
+        "zh": "pornmaster-noobxl-illustrious-add-details",
+        "desc": "",
+        "base": "NoobAI",
+        "file": "pornmaster-noobxl-illustrious-add-details.safetensors",
+        "mb": 971
+      },
+      {
+        "cat": "增强工具",
+        "code": "E02",
+        "zh": "realistic-skin-texture-style-xl-detailed-ski…",
+        "desc": "",
+        "base": "Flux",
+        "file": "realistic-skin-texture-style-xl-detailed-skin-sd1.5-flux1d-pony-illu.safetensors",
+        "mb": 642
+      },
+      {
+        "cat": "增强工具",
+        "code": "E03",
+        "zh": "LBB RealSkinXL",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "LBB_RealSkinXL.safetensors",
+        "mb": 435
+      },
+      {
+        "cat": "增强工具",
+        "code": "E04",
+        "zh": "fucked-silly-lewd-details-enchancer-v2.0-ext…",
+        "desc": "",
+        "base": "NoobAI",
+        "file": "fucked-silly-lewd-details-enchancer-v2.0-extreme-sex-illustriousxl-noobai-pony-xl.safetensors",
+        "mb": 435
+      },
+      {
+        "cat": "增强工具",
+        "code": "E05",
+        "zh": "super-skin-detailer-by-stable-yogi",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "super-skin-detailer-by-stable-yogi.safetensors",
+        "mb": 435
+      },
+      {
+        "cat": "增强工具",
+        "code": "E06",
+        "zh": "dark-void-hyperdetail-render-comfy",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "dark-void-hyperdetail-render-comfy.safetensors",
+        "mb": 224
+      },
+      {
+        "cat": "增强工具",
+        "code": "E07",
+        "zh": "Detail Tweaker XL",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Detail_Tweaker_XL.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "增强工具",
+        "code": "E08",
+        "zh": "add-micro-details-concept-illustrious-pony-n…",
+        "desc": "",
+        "base": "NoobAI",
+        "file": "add-micro-details-concept-illustrious-pony-noobai.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "增强工具",
+        "code": "E09",
+        "zh": "detail-tweaker-illustrious-by-stable-yogi",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "detail-tweaker-illustrious-by-stable-yogi.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "增强工具",
+        "code": "E10",
+        "zh": "detailer-il",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "detailer-il.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "增强工具",
+        "code": "E11",
+        "zh": "detailer-tool-concept-lora-illustriousxl",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "detailer-tool-concept-lora-illustriousxl.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "增强工具",
+        "code": "E12",
+        "zh": "精致眼瞳",
+        "desc": "专门优化眼睛",
+        "base": "SDXL",
+        "file": "eyes-for-illustrious-lora-perfect-anime-eyes.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "增强工具",
+        "code": "E13",
+        "zh": "perfect-eyes-xl",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "perfect-eyes-xl.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "增强工具",
+        "code": "E14",
+        "zh": "see through silhouette clothing",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "see_through_silhouette_clothing.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "增强工具",
+        "code": "E15",
+        "zh": "skin-realism-acne-skin-details-imperfections…",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "skin-realism-acne-skin-details-imperfections-sdxl.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "增强工具",
+        "code": "E16",
+        "zh": "smooth-detailer-booster-noobai-illustrious-p…",
+        "desc": "",
+        "base": "NoobAI",
+        "file": "smooth-detailer-booster-noobai-illustrious-pony.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "增强工具",
+        "code": "E17",
+        "zh": "wet-skin-pony-illustrious",
+        "desc": "",
+        "base": "Pony",
+        "file": "wet-skin-pony-illustrious.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "增强工具",
+        "code": "E18",
+        "zh": "Masterpieces 画质增强",
+        "desc": "Krea2 版质量增强 v5.1，参考图权重0.77",
+        "base": "Krea2",
+        "file": "krea2_masterpieces_v51.safetensors",
+        "mb": 205
+      },
+      {
+        "cat": "增强工具",
+        "code": "E19",
+        "zh": "Unfazed 柔和细节增强",
+        "desc": "加强皮肤柔性质感与布料细节；3D 渲染向，无描边。作者权重 0.8",
+        "base": "Illustrious",
+        "file": "Unfazed_Soft_Detailer_IL_v20.safetensors",
+        "mb": 193
+      },
+      {
+        "cat": "增强工具",
+        "code": "E20",
+        "zh": "Detail Enhancer (SDXL)",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Detail_Enhancer_(SDXL).safetensors",
+        "mb": 109
+      },
+      {
+        "cat": "增强工具",
+        "code": "E21",
+        "zh": "Pantyhose Enhancer v3",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Pantyhose_Enhancer_v3.safetensors",
+        "mb": 109
+      },
+      {
+        "cat": "增强工具",
+        "code": "E22",
+        "zh": "glossy-skin-illustrious-pony",
+        "desc": "",
+        "base": "Pony",
+        "file": "glossy-skin-illustrious-pony.safetensors",
+        "mb": 109
+      },
+      {
+        "cat": "增强工具",
+        "code": "E23",
+        "zh": "ultrareal-breast-nipple-detailer",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "ultrareal-breast-nipple-detailer.safetensors",
+        "mb": 97
+      },
+      {
+        "cat": "增强工具",
+        "code": "E24",
+        "zh": "hand",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "hand.safetensors",
+        "mb": 90
+      },
+      {
+        "cat": "增强工具",
+        "code": "E25",
+        "zh": "realistic-skin-for-pornmasterpro noob",
+        "desc": "",
+        "base": "NoobAI",
+        "file": "realistic-skin-for-pornmasterpro_noob.safetensors",
+        "mb": 81
+      },
+      {
+        "cat": "增强工具",
+        "code": "E26",
+        "zh": "enchanting-eyes-detailed-eyes",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "enchanting-eyes-detailed-eyes.safetensors",
+        "mb": 52
+      },
+      {
+        "cat": "增强工具",
+        "code": "E27",
+        "zh": "lighting-darkness-slider",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "lighting-darkness-slider.safetensors",
+        "mb": 45
+      },
+      {
+        "cat": "增强工具",
+        "code": "E28",
+        "zh": "dark (dramatic chiaroscuro lighting) - slide…",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "dark_(dramatic_chiaroscuro_lighting)_-_sliders.ntcai.xyz.safetensors",
+        "mb": 33
+      },
+      {
+        "cat": "增强工具",
+        "code": "E29",
+        "zh": "better see through or wet clothes nipples vi…",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "better_see_through_or_wet_clothes_nipples_visible_th.safetensors",
+        "mb": 28
+      },
+      {
+        "cat": "增强工具",
+        "code": "E30",
+        "zh": "eye-detail-lora-illustrious-flux",
+        "desc": "",
+        "base": "Flux",
+        "file": "eye-detail-lora-illustrious-flux.safetensors",
+        "mb": 18
+      },
+      {
+        "cat": "增强工具",
+        "code": "E31",
+        "zh": "bss-detail-enhancer-slider-xl-il-pn",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "bss-detail-enhancer-slider-xl-il-pn.safetensors",
+        "mb": 17
+      },
+      {
+        "cat": "增强工具",
+        "code": "E32",
+        "zh": "[KREA 2] Detail Slider",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "[KREA_2]_Detail_Slider.safetensors",
+        "mb": 11
+      },
+      {
+        "cat": "增强工具",
+        "code": "E33",
+        "zh": "detail-slider-lora-illustrious-xl",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "detail-slider-lora-illustrious-xl.safetensors",
+        "mb": 8
+      },
+      {
+        "cat": "增强工具",
+        "code": "E34",
+        "zh": "dramatic-lighting-slider-illustrious",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "dramatic-lighting-slider-illustrious.safetensors",
+        "mb": 8
+      },
+      {
+        "cat": "增强工具",
+        "code": "E35",
+        "zh": "ill celshaded slider",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "ill_celshaded_slider.safetensors",
+        "mb": 8
+      },
+      {
+        "cat": "增强工具",
+        "code": "E36",
+        "zh": "ill detail slider",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "ill_detail_slider.safetensors",
+        "mb": 8
+      },
+      {
+        "cat": "增强工具",
+        "code": "E37",
+        "zh": "add-detail-slider",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "add-detail-slider.safetensors",
+        "mb": 5
+      }
+    ],
+    "待确认": [
+      {
+        "cat": "待确认",
+        "code": "?01",
+        "zh": "IL",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "IL.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "待确认",
+        "code": "?02",
+        "zh": "lora-adult-style checkpoint-2500",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "lora-adult-style_checkpoint-2500.safetensors",
+        "mb": 177
+      },
+      {
+        "cat": "待确认",
+        "code": "?03",
+        "zh": "lora-safe-style checkpoint-1500",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "lora-safe-style_checkpoint-1500.safetensors",
+        "mb": 177
+      },
+      {
+        "cat": "待确认",
+        "code": "?04",
+        "zh": "pytorch lora weights (1)",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "pytorch_lora_weights (1).safetensors",
+        "mb": 177
+      },
+      {
+        "cat": "待确认",
+        "code": "?05",
+        "zh": "pytorch lora weights",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "pytorch_lora_weights.safetensors",
+        "mb": 177
+      }
+    ],
+    "通用动漫": [
+      {
+        "cat": "通用动漫",
+        "code": "D01",
+        "zh": "SOS风格模型 Illustrious",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "SOS风格模型_Illustrious.safetensors",
+        "mb": 435
+      },
+      {
+        "cat": "通用动漫",
+        "code": "D02",
+        "zh": "ratatatat74风格模型 Illustrious",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "ratatatat74风格模型_Illustrious.safetensors",
+        "mb": 435
+      },
+      {
+        "cat": "通用动漫",
+        "code": "D03",
+        "zh": "粗墨线写实",
+        "desc": "粗轮廓线＋写实上色",
+        "base": "未知",
+        "file": "bold-inked-anime-realism-comfy.safetensors",
+        "mb": 224
+      },
+      {
+        "cat": "通用动漫",
+        "code": "D04",
+        "zh": "Illustrious子供 v1.0",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Illustrious子供_v1.0.safetensors",
+        "mb": 193
+      },
+      {
+        "cat": "通用动漫",
+        "code": "D05",
+        "zh": "二次元 loli  V1.0",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "二次元 loli _V1.0.safetensors",
+        "mb": 193
+      },
+      {
+        "cat": "通用动漫",
+        "code": "D06",
+        "zh": "二次元可爱画风 xiaoxing xiaoxing v2",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "二次元可爱画风_xiaoxing_xiaoxing_v2.safetensors",
+        "mb": 193
+      },
+      {
+        "cat": "通用动漫",
+        "code": "D07",
+        "zh": "幻想-米糕幼儿园 v1.0",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "幻想-米糕幼儿园_v1.0.safetensors",
+        "mb": 193
+      },
+      {
+        "cat": "通用动漫",
+        "code": "D08",
+        "zh": "清新动漫推文小说少年少女 v1.0",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "清新动漫推文小说少年少女_v1.0.safetensors",
+        "mb": 193
+      },
+      {
+        "cat": "通用动漫",
+        "code": "D09",
+        "zh": "MOSS 动画",
+        "desc": "动画风格",
+        "base": "未知",
+        "file": "moss_anime.safetensors",
+        "mb": 71
+      },
+      {
+        "cat": "通用动漫",
+        "code": "D10",
+        "zh": "Illustrious 糖霜幻境 糖霜幻境 V1",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Illustrious_糖霜幻境_糖霜幻境_V1.safetensors",
+        "mb": 67
+      },
+      {
+        "cat": "通用动漫",
+        "code": "D11",
+        "zh": "envy anime digital painting",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "envy_anime_digital_painting.safetensors",
+        "mb": 45
+      },
+      {
+        "cat": "通用动漫",
+        "code": "D12",
+        "zh": "CGI 动漫风",
+        "desc": "SDXL，3D CG 质感动漫",
+        "base": "SDXL",
+        "file": "CgiAnime.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "通用动漫",
+        "code": "D13",
+        "zh": "Anima C 风格",
+        "desc": "anima 架构通用动漫",
+        "base": "Anima",
+        "file": "anima_Cstyle.safetensors",
+        "mb": 766
+      },
+      {
+        "cat": "通用动漫",
+        "code": "D14",
+        "zh": "Krea2 动漫平涂",
+        "desc": "krea2 架构，平涂动漫",
+        "base": "Krea2",
+        "file": "k2_anime_flat_v20.safetensors",
+        "mb": 125
+      },
+      {
+        "cat": "通用动漫",
+        "code": "D15",
+        "zh": "Krea2 基础",
+        "desc": "krea2 架构基础 LoRA",
+        "base": "Krea2",
+        "file": "krea2_v1.safetensors",
+        "mb": 218
+      }
+    ],
+    "厚涂半写实": [
+      {
+        "cat": "厚涂半写实",
+        "code": "H01",
+        "zh": "厚涂风 V1.1 Lora",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "厚涂风_V1.1_Lora.safetensors",
+        "mb": 972
+      },
+      {
+        "cat": "厚涂半写实",
+        "code": "H02",
+        "zh": "LBB FineOilGame",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "LBB_FineOilGame.safetensors",
+        "mb": 870
+      },
+      {
+        "cat": "厚涂半写实",
+        "code": "H03",
+        "zh": "beauty asian xl",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "beauty_asian_xl.safetensors",
+        "mb": 870
+      },
+      {
+        "cat": "厚涂半写实",
+        "code": "H04",
+        "zh": "beauty east asian",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "beauty_east_asian.safetensors",
+        "mb": 870
+      },
+      {
+        "cat": "厚涂半写实",
+        "code": "H05",
+        "zh": "sdxl-film-photography-style",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "sdxl-film-photography-style.safetensors",
+        "mb": 870
+      },
+      {
+        "cat": "厚涂半写实",
+        "code": "H06",
+        "zh": "绪儿厚涂 V3",
+        "desc": "构图光影质感，触发词 XUER guangying",
+        "base": "Illustrious",
+        "file": "XuEr_thick_paint_v3.safetensors",
+        "mb": 650
+      },
+      {
+        "cat": "厚涂半写实",
+        "code": "H07",
+        "zh": "LBB PremiumPortrait",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "LBB_PremiumPortrait.safetensors",
+        "mb": 435
+      },
+      {
+        "cat": "厚涂半写实",
+        "code": "H08",
+        "zh": "beauty korean ig",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "beauty_korean_ig.safetensors",
+        "mb": 435
+      },
+      {
+        "cat": "厚涂半写实",
+        "code": "H09",
+        "zh": "beauty prg",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "beauty_prg.safetensors",
+        "mb": 435
+      },
+      {
+        "cat": "厚涂半写实",
+        "code": "H10",
+        "zh": "LBB RealTextureKGirl",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "LBB_RealTextureKGirl.safetensors",
+        "mb": 386
+      },
+      {
+        "cat": "厚涂半写实",
+        "code": "H11",
+        "zh": "Qiyue BeautyFace SDXL",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Qiyue_BeautyFace_SDXL.safetensors",
+        "mb": 325
+      },
+      {
+        "cat": "厚涂半写实",
+        "code": "H12",
+        "zh": "Digital CG K2",
+        "desc": "Krea2 Turbo，8步 CFG1.0",
+        "base": "Krea2",
+        "file": "K2-CG.safetensors",
+        "mb": 224
+      },
+      {
+        "cat": "厚涂半写实",
+        "code": "H13",
+        "zh": "油画肖像",
+        "desc": "厚涂油画人像",
+        "base": "未知",
+        "file": "k2_oil_portrait.safetensors",
+        "mb": 224
+      },
+      {
+        "cat": "厚涂半写实",
+        "code": "H14",
+        "zh": "韩式厚涂插画",
+        "desc": "韩系柔光厚涂",
+        "base": "Krea2",
+        "file": "korean_thick_paint_illus.safetensors",
+        "mb": 224
+      },
+      {
+        "cat": "厚涂半写实",
+        "code": "H15",
+        "zh": "厚涂彩漫 Krea2",
+        "desc": "Krea2 厚涂彩漫",
+        "base": "Krea2",
+        "file": "krea2_thick_paint_comic.safetensors",
+        "mb": 224
+      },
+      {
+        "cat": "厚涂半写实",
+        "code": "H16",
+        "zh": "厚涂混合 KXY",
+        "desc": "中式/红眼/发饰，触发词 YFG/KFG/XFG",
+        "base": "Illustrious",
+        "file": "KXY.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "厚涂半写实",
+        "code": "H17",
+        "zh": "写实 CG",
+        "desc": "触发词 realistic_cg_v1，CFG4/50步",
+        "base": "Illustrious",
+        "file": "realistic_cg_v1.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "厚涂半写实",
+        "code": "H18",
+        "zh": "JK thick paint style",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "JK_thick_paint_style.safetensors",
+        "mb": 164
+      },
+      {
+        "cat": "厚涂半写实",
+        "code": "H19",
+        "zh": "LBB ThickPaint",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "LBB_ThickPaint.safetensors",
+        "mb": 109
+      },
+      {
+        "cat": "厚涂半写实",
+        "code": "H20",
+        "zh": "Krea2 CG 风格",
+        "desc": "krea2，触发词 cgstyle，精致 3D CG",
+        "base": "Krea2",
+        "file": "k2_cgstyle_nnegret.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "厚涂半写实",
+        "code": "H21",
+        "zh": "Krea2 3D 国风",
+        "desc": "krea2，现代中国 3D 风",
+        "base": "Krea2",
+        "file": "krea2_3dmodern_chinese.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "厚涂半写实",
+        "code": "H22",
+        "zh": "MOSS 三渲二",
+        "desc": "moss_image 架构，Blender 三渲二",
+        "base": "MOSS",
+        "file": "moss_blender3d.safetensors",
+        "mb": 138
+      },
+      {
+        "cat": "厚涂半写实",
+        "code": "H23",
+        "zh": "U3D 动漫",
+        "desc": "SDXL，Unity 3D 动漫风",
+        "base": "SDXL",
+        "file": "u3da.safetensors",
+        "mb": 218
+      }
+    ],
+    "画师风格": [
+      {
+        "cat": "画师风格",
+        "code": "A01",
+        "zh": "BArtstyle 蔚蓝档案",
+        "desc": "蔚蓝档案平涂画风 Krea2-V2，参考图权重0.33",
+        "base": "Krea2",
+        "file": "bartstyle_krea2_v2.safetensors",
+        "mb": 895
+      },
+      {
+        "cat": "画师风格",
+        "code": "A02",
+        "zh": "LBB KrStanding",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "LBB_KrStanding.safetensors",
+        "mb": 870
+      },
+      {
+        "cat": "画师风格",
+        "code": "A03",
+        "zh": "Ri-mix 画风",
+        "desc": "柔和配色",
+        "base": "SDXL",
+        "file": "ri-mix-style-lora-pony-illustrious-flux.safetensors",
+        "mb": 664
+      },
+      {
+        "cat": "画师风格",
+        "code": "A04",
+        "zh": "LBB FineLine",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "LBB_FineLine.safetensors",
+        "mb": 435
+      },
+      {
+        "cat": "画师风格",
+        "code": "A05",
+        "zh": "LBB Jing",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "LBB_Jing.safetensors",
+        "mb": 435
+      },
+      {
+        "cat": "画师风格",
+        "code": "A06",
+        "zh": "LBB MoliFace",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "LBB_MoliFace.safetensors",
+        "mb": 435
+      },
+      {
+        "cat": "画师风格",
+        "code": "A07",
+        "zh": "武田弘光 近期画风",
+        "desc": "他近年的笔触",
+        "base": "SDXL",
+        "file": "takeda-hiromitsu-recent-style-noobai-hassaku-wai-pony.safetensors",
+        "mb": 234
+      },
+      {
+        "cat": "画师风格",
+        "code": "A08",
+        "zh": "Soraoraora 画风",
+        "desc": "明亮活泼",
+        "base": "SDXL",
+        "file": "soraoraora-style-lora-for-ponyxl-illustrious.safetensors",
+        "mb": 229
+      },
+      {
+        "cat": "画师风格",
+        "code": "A09",
+        "zh": "Nijireol 玻璃质",
+        "desc": "极细线条＋通透感，Krea2 王牌",
+        "base": "未知",
+        "file": "Nijireol_Krea2_v1_Ep5.safetensors",
+        "mb": 224
+      },
+      {
+        "cat": "画师风格",
+        "code": "A10",
+        "zh": "[画师] AGOTO",
+        "desc": "色彩浓",
+        "base": "SDXL",
+        "file": "[Artist_Style]AGOTO_Illustrious.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "画师风格",
+        "code": "A11",
+        "zh": "[画师] Daroon5",
+        "desc": "偏写实",
+        "base": "SDXL",
+        "file": "[Artist_Style]Daroon5_Illustrious.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "画师风格",
+        "code": "A12",
+        "zh": "Dandonfuga 画风",
+        "desc": "饱满曲线＋柔光",
+        "base": "SDXL",
+        "file": "dandonfuga-style-illustrious-pony-flux.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "画师风格",
+        "code": "A13",
+        "zh": "SakimiChan 画风",
+        "desc": "顶流，柔和光晕＋细腻肌肤",
+        "base": "SDXL",
+        "file": "sakimi-chan-style-pony-illustrious-flux.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "画师风格",
+        "code": "A14",
+        "zh": "Zavy's Dark Atmospheric Contrast - SDXL",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Zavy's_Dark_Atmospheric_Contrast_-_SDXL.safetensors",
+        "mb": 217
+      },
+      {
+        "cat": "画师风格",
+        "code": "A15",
+        "zh": "【自用】有棱有角的可爱画风 v1.0",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "【自用】有棱有角的可爱画风_v1.0.safetensors",
+        "mb": 193
+      },
+      {
+        "cat": "画师风格",
+        "code": "A16",
+        "zh": "米山舞 Yoneyama Mai v1.0",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "米山舞 Yoneyama Mai_v1.0.safetensors",
+        "mb": 193
+      },
+      {
+        "cat": "画师风格",
+        "code": "A17",
+        "zh": "咒术回战 画风",
+        "desc": "动画风",
+        "base": "SDXL",
+        "file": "jjk_style.safetensors",
+        "mb": 188
+      },
+      {
+        "cat": "画师风格",
+        "code": "A18",
+        "zh": "lora-style checkpoint-1000",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "lora-style_checkpoint-1000.safetensors",
+        "mb": 177
+      },
+      {
+        "cat": "画师风格",
+        "code": "A19",
+        "zh": "style v3",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "style_v3.safetensors",
+        "mb": 177
+      },
+      {
+        "cat": "画师风格",
+        "code": "A20",
+        "zh": "whale mihoyo",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "whale_mihoyo.safetensors",
+        "mb": 177
+      },
+      {
+        "cat": "画师风格",
+        "code": "A21",
+        "zh": "whale style safe",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "whale_style_safe.safetensors",
+        "mb": 177
+      },
+      {
+        "cat": "画师风格",
+        "code": "A22",
+        "zh": "Juggernaut Cinematic XL LoRA",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "Juggernaut_Cinematic_XL_LoRA.safetensors",
+        "mb": 163
+      },
+      {
+        "cat": "画师风格",
+        "code": "A23",
+        "zh": "LBB BetterPicture",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "LBB_BetterPicture.safetensors",
+        "mb": 163
+      },
+      {
+        "cat": "画师风格",
+        "code": "A25",
+        "zh": "MOSS 美型",
+        "desc": "美化人像",
+        "base": "未知",
+        "file": "moss_beauty.safetensors",
+        "mb": 71
+      },
+      {
+        "cat": "画师风格",
+        "code": "A26",
+        "zh": "Commix 画风",
+        "desc": "美式漫画感",
+        "base": "Flux",
+        "file": "commix-style-lora-pony-illustrious-flux.safetensors",
+        "mb": 55
+      },
+      {
+        "cat": "画师风格",
+        "code": "A27",
+        "zh": "Citron 画风",
+        "desc": "圆润可爱",
+        "base": "Flux",
+        "file": "cat-ss-citron-secret-styles-illustrious-noobai-flux-pony.safetensors",
+        "mb": 37
+      },
+      {
+        "cat": "画师风格",
+        "code": "A28",
+        "zh": "Zankuro 画风",
+        "desc": "厚涂感强",
+        "base": "Flux",
+        "file": "zankuro-artist-style-illustrious-noob-ai-pony-flux-sd1.5.safetensors",
+        "mb": 37
+      },
+      {
+        "cat": "画师风格",
+        "code": "A29",
+        "zh": "Derpixon 画风",
+        "desc": "动画感强",
+        "base": "Flux",
+        "file": "derpixon-artist-style-lora-illustrious-noobai-ponyxl-flux.1-d.safetensors",
+        "mb": 18
+      },
+      {
+        "cat": "画师风格",
+        "code": "A30",
+        "zh": "Porforever 画风",
+        "desc": "清透",
+        "base": "Flux",
+        "file": "porforever-style-pony-flux-illustrious.safetensors",
+        "mb": 18
+      },
+      {
+        "cat": "画师风格",
+        "code": "A31",
+        "zh": "王者荣耀 CG",
+        "desc": "anima 架构，王者画风",
+        "base": "Anima",
+        "file": "HOKcg.safetensors",
+        "mb": 88
+      }
+    ],
+    "画风·游戏": [
+      {
+        "cat": "画风·游戏",
+        "code": "W02",
+        "zh": "KR2 Neon Damnation",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "KR2_Neon_Damnation.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "画风·游戏",
+        "code": "W03",
+        "zh": "z3画风 illv0.1",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "z3画风_illv0.1.safetensors",
+        "mb": 163
+      },
+      {
+        "cat": "画风·游戏",
+        "code": "W04",
+        "zh": "原神截图风",
+        "desc": "SDXL，游戏截图质感",
+        "base": "SDXL",
+        "file": "genshin_screenshot_style.safetensors",
+        "mb": 269
+      }
+    ],
+    "其他": [
+      {
+        "cat": "其他",
+        "code": "Z01",
+        "zh": "Krea2·全能NSFW",
+        "desc": "内容大合集",
+        "base": "未知",
+        "file": "Krea2 AIO NSFW LoRA.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "其他",
+        "code": "Z02",
+        "zh": "咒术回战·漫画风",
+        "desc": "黑白网点",
+        "base": "SDXL",
+        "file": "jjk_manga_style.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "其他",
+        "code": "Z03",
+        "zh": "Pony·真实 NSFW",
+        "desc": "偏写实的裸体",
+        "base": "SDXL",
+        "file": "pony-nsfw-explicit-realistic-photography.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "其他",
+        "code": "Z04",
+        "zh": "genitalia",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "genitalia.safetensors",
+        "mb": 90
+      },
+      {
+        "cat": "其他",
+        "code": "Z05",
+        "zh": "年龄调整 Age slide v2.0",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "年龄调整 Age slide_v2.0.safetensors",
+        "mb": 50
+      }
+    ],
+    "绘画媒介": [
+      {
+        "cat": "绘画媒介",
+        "code": "M01",
+        "zh": "巴洛克油画",
+        "desc": "古典油画笔触，浓重复古",
+        "base": "未知",
+        "file": "k2_baroque.safetensors",
+        "mb": 448
+      },
+      {
+        "cat": "绘画媒介",
+        "code": "M02",
+        "zh": "青蓝水墨",
+        "desc": "青色调水墨扩散",
+        "base": "未知",
+        "file": "k2_inkwash_azure.safetensors",
+        "mb": 448
+      },
+      {
+        "cat": "绘画媒介",
+        "code": "M03",
+        "zh": "绘本水粉",
+        "desc": "儿童绘本质感",
+        "base": "未知",
+        "file": "k2_storybook_gouache.safetensors",
+        "mb": 448
+      },
+      {
+        "cat": "绘画媒介",
+        "code": "M04",
+        "zh": "静水彩",
+        "desc": "安静清淡的水彩",
+        "base": "未知",
+        "file": "k2_watercolor_calm.safetensors",
+        "mb": 448
+      },
+      {
+        "cat": "绘画媒介",
+        "code": "M05",
+        "zh": "LBB ComicStyleBD",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "LBB_ComicStyleBD.safetensors",
+        "mb": 435
+      },
+      {
+        "cat": "绘画媒介",
+        "code": "M06",
+        "zh": "二次元角色立绘-大背景 v0.1",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "二次元角色立绘-大背景_v0.1.safetensors",
+        "mb": 386
+      },
+      {
+        "cat": "绘画媒介",
+        "code": "M07",
+        "zh": "鸟·无描线",
+        "desc": "去掉轮廓线的纯色块风",
+        "base": "SD1.5",
+        "file": "tori-kun-no-lineart-artist-style-illustrious-noobai-ponyxl-flux.1-d.safetensors",
+        "mb": 328
+      },
+      {
+        "cat": "绘画媒介",
+        "code": "M08",
+        "zh": "纯色 扁平-极简主义风格 llustrious",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "纯色_扁平-极简主义风格_llustrious.safetensors",
+        "mb": 325
+      },
+      {
+        "cat": "绘画媒介",
+        "code": "M09",
+        "zh": "扁平卡通",
+        "desc": "美式扁平淡色",
+        "base": "未知",
+        "file": "flat_cartoon.safetensors",
+        "mb": 224
+      },
+      {
+        "cat": "绘画媒介",
+        "code": "M10",
+        "zh": "扁平幻想",
+        "desc": "扁平淡色＋轻幻想",
+        "base": "未知",
+        "file": "flat_whimsy.safetensors",
+        "mb": 224
+      },
+      {
+        "cat": "绘画媒介",
+        "code": "M11",
+        "zh": "赛璐璐动画",
+        "desc": "平涂硬边，老动画感",
+        "base": "未知",
+        "file": "k2_cel_anime.safetensors",
+        "mb": 224
+      },
+      {
+        "cat": "绘画媒介",
+        "code": "M12",
+        "zh": "玫瑰水墨",
+        "desc": "粉调水墨扩散",
+        "base": "未知",
+        "file": "k2_inkwash_rose.safetensors",
+        "mb": 224
+      },
+      {
+        "cat": "绘画媒介",
+        "code": "M13",
+        "zh": "动画水彩",
+        "desc": "二次元水彩上色",
+        "base": "未知",
+        "file": "k2_watercolor_anime.safetensors",
+        "mb": 224
+      },
+      {
+        "cat": "绘画媒介",
+        "code": "M14",
+        "zh": "田园水彩",
+        "desc": "乡村小屋色调水彩",
+        "base": "未知",
+        "file": "k2_watercolor_cottage.safetensors",
+        "mb": 224
+      },
+      {
+        "cat": "绘画媒介",
+        "code": "M15",
+        "zh": "Illustrious 平涂",
+        "desc": "平涂上色",
+        "base": "SDXL",
+        "file": "ill_flat_anime.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "绘画媒介",
+        "code": "M16",
+        "zh": "Line Art Anime Flat",
+        "desc": "平涂线稿风 Krea2 v3，参考图权重0.37",
+        "base": "Krea2",
+        "file": "krea2_linanime_v3.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "绘画媒介",
+        "code": "M17",
+        "zh": "赛璐璐风二次元平涂 v1.0",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "赛璐璐风二次元平涂_v1.0.safetensors",
+        "mb": 193
+      },
+      {
+        "cat": "绘画媒介",
+        "code": "M18",
+        "zh": "Krea2 平涂动画风",
+        "desc": "扁平上色",
+        "base": "未知",
+        "file": "Krea_2_Flat_Illustration_Anime_Style.safetensors",
+        "mb": 109
+      },
+      {
+        "cat": "绘画媒介",
+        "code": "M19",
+        "zh": "lineless style",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "lineless_style.safetensors",
+        "mb": 81
+      },
+      {
+        "cat": "绘画媒介",
+        "code": "M20",
+        "zh": "Shrekman 混合风",
+        "desc": "漫画笔触混合",
+        "base": "Flux",
+        "file": "painted-comic-pony-flux-illustrious-shrekman-style-mix.safetensors",
+        "mb": 18
+      },
+      {
+        "cat": "绘画媒介",
+        "code": "M21",
+        "zh": "彩色线稿",
+        "desc": "线条本身就带颜色",
+        "base": "SDXL",
+        "file": "colorful-lineart.safetensors",
+        "mb": 14
+      }
+    ],
+    "性爱姿势": [
+      {
+        "cat": "性爱姿势",
+        "code": "X01",
+        "zh": "高难群交",
+        "desc": "多人高难度姿势",
+        "base": "SDXL",
+        "file": "group-sex-acrobatic-style.safetensors",
+        "mb": 253
+      },
+      {
+        "cat": "性爱姿势",
+        "code": "X02",
+        "zh": "种付压制",
+        "desc": "标准种付位",
+        "base": "SDXL",
+        "file": "Mating press position LoRa _ Illustrious.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "性爱姿势",
+        "code": "X03",
+        "zh": "种付·十指相扣",
+        "desc": "NTR 视角，牵手种付",
+        "base": "SDXL",
+        "file": "Mating_Press_Holding_Hands_(NTR_POV).safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "性爱姿势",
+        "code": "X04",
+        "zh": "丸吞",
+        "desc": "整体被吞入",
+        "base": "SDXL",
+        "file": "Vore_.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "性爱姿势",
+        "code": "X05",
+        "zh": "事后乳交",
+        "desc": "乳交结束后的状态",
+        "base": "SDXL",
+        "file": "after-paizuri-lora-ponyxl-illustrious.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "性爱姿势",
+        "code": "X06",
+        "zh": "口交手势·概念",
+        "desc": "手指比圆的手势暗示",
+        "base": "SDXL",
+        "file": "concept-fellatio-gesture-with-finger-circle-illustrious.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "性爱姿势",
+        "code": "X07",
+        "zh": "双人乳交",
+        "desc": "配合着用双乳夹",
+        "base": "SDXL",
+        "file": "cooperative-paizuri-lora-ponyxl-illustrious.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "性爱姿势",
+        "code": "X08",
+        "zh": "POV 反向骑乘",
+        "desc": "女主背对坐在身上",
+        "base": "SDXL",
+        "file": "pov-reverse-cowgirl-position-lora-ponyxl-illustrious.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "性爱姿势",
+        "code": "X09",
+        "zh": "反向口交",
+        "desc": "倒过来含着",
+        "base": "SDXL",
+        "file": "reverse-fellatio-lora-ponyxl-illustrious.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "性爱姿势",
+        "code": "X10",
+        "zh": "站立劈叉位",
+        "desc": "站立单腿高举",
+        "base": "SDXL",
+        "file": "standing-split-sex-position-lora-ponyxl-illustrious.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "性爱姿势",
+        "code": "X11",
+        "zh": "桌下偷口",
+        "desc": "桌子底下偷偷口交",
+        "base": "SDXL",
+        "file": "stealth-fellatio-under-table-lora-ponyxl-illustrious.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "性爱姿势",
+        "code": "X12",
+        "zh": "胸部夹脸",
+        "desc": "男方脸埋在双乳之间",
+        "base": "SDXL",
+        "file": "head-between-breasts-missionary-motorboat-size-difference-pony-illustr.safetensors",
+        "mb": 136
+      },
+      {
+        "cat": "性爱姿势",
+        "code": "X13",
+        "zh": "丸吞",
+        "desc": "整体被吞入",
+        "base": "SDXL",
+        "file": "丸呑み(足)_vore(legs).safetensors",
+        "mb": 122
+      },
+      {
+        "cat": "性爱姿势",
+        "code": "X14",
+        "zh": "事后吞咽",
+        "desc": "口交结束后咽下",
+        "base": "SDXL",
+        "file": "after-fellatio-gokkun-lora.safetensors",
+        "mb": 109
+      },
+      {
+        "cat": "性爱姿势",
+        "code": "X15",
+        "zh": "POV 传教士·并腿",
+        "desc": "双腿并拢的传教士位",
+        "base": "SDXL",
+        "file": "pov-missionary-legs-together-lora.safetensors",
+        "mb": 109
+      },
+      {
+        "cat": "性爱姿势",
+        "code": "X16",
+        "zh": "POV 传教士·抬腿",
+        "desc": "女主仰卧，双腿抬高，第一人称俯视",
+        "base": "SDXL",
+        "file": "pov-missionary-raised-legs-lora.safetensors",
+        "mb": 109
+      },
+      {
+        "cat": "性爱姿势",
+        "code": "X17",
+        "zh": "低角度口交",
+        "desc": "从下方仰视的口交",
+        "base": "SDXL",
+        "file": "フェラチオ(ローアングル)_fellatio below veiwer.safetensors",
+        "mb": 109
+      },
+      {
+        "cat": "性爱姿势",
+        "code": "X18",
+        "zh": "骑乘",
+        "desc": "女上位",
+        "base": "SDXL",
+        "file": "cowgirl-arms-on-boy-s-knee-illustrious-pony.safetensors",
+        "mb": 60
+      },
+      {
+        "cat": "性爱姿势",
+        "code": "X19",
+        "zh": "仰头传教士",
+        "desc": "头向后仰的传教士",
+        "base": "SDXL",
+        "file": "head-back-missionary-illustrious-pony.safetensors",
+        "mb": 60
+      },
+      {
+        "cat": "性爱姿势",
+        "code": "X20",
+        "zh": "贴身压迫位",
+        "desc": "紧贴着压上去的体位",
+        "base": "SDXL",
+        "file": "pressing-sex-illutrious-pony-missionary-dpggy-style.safetensors",
+        "mb": 60
+      },
+      {
+        "cat": "性爱姿势",
+        "code": "X21",
+        "zh": "压制传教士",
+        "desc": "按手腕压制的传教士",
+        "base": "SDXL",
+        "file": "restraind-missionary-sex-illustrious-pony.safetensors",
+        "mb": 60
+      },
+      {
+        "cat": "性爱姿势",
+        "code": "X22",
+        "zh": "骑乘",
+        "desc": "女上位",
+        "base": "SDXL",
+        "file": "armgrab-cowgirl-sex-illustrious-pony.safetensors",
+        "mb": 58
+      },
+      {
+        "cat": "性爱姿势",
+        "code": "X23",
+        "zh": "深喉",
+        "desc": "喉部插入",
+        "base": "SDXL",
+        "file": "deepthroat (girl lying).safetensors",
+        "mb": 58
+      },
+      {
+        "cat": "性爱姿势",
+        "code": "X24",
+        "zh": "桌前后入",
+        "desc": "趴在桌子上被后入",
+        "base": "SDXL",
+        "file": "doggystyle-over-desk-illustrious-pony.safetensors",
+        "mb": 58
+      },
+      {
+        "cat": "性爱姿势",
+        "code": "X25",
+        "zh": "掐腰传教士",
+        "desc": "男方双手掐住腰的传教士",
+        "base": "SDXL",
+        "file": "waist-grab-missionary-sex-pony-illustrious.safetensors",
+        "mb": 58
+      },
+      {
+        "cat": "性爱姿势",
+        "code": "X26",
+        "zh": "口交支配",
+        "desc": "女方主导的口交",
+        "base": "SDXL",
+        "file": "fellatio-domination-concept.safetensors",
+        "mb": 55
+      },
+      {
+        "cat": "性爱姿势",
+        "code": "X27",
+        "zh": "POV 俯视做爱",
+        "desc": "从上方俯视传教士/后入/种付三合一",
+        "base": "SDXL",
+        "file": "pov-sex-looking-down-updated-missionary-doggy-style-mating-press.safetensors",
+        "mb": 55
+      },
+      {
+        "cat": "性爱姿势",
+        "code": "X28",
+        "zh": "POV 站立后入",
+        "desc": "女方站着被从后抱，仰头看",
+        "base": "SDXL",
+        "file": "pov-standing-doggy-style-missionary-looking-up-remake.safetensors",
+        "mb": 55
+      }
+    ],
+    "阴部细节": [
+      {
+        "cat": "阴部细节",
+        "code": "V01",
+        "zh": "粉嫩阴部",
+        "desc": "整体偏粉，压掉发黑",
+        "base": "SDXL",
+        "file": "PinkPussy.safetensors",
+        "mb": 218
+      }
+    ],
+    "Krea2 NSFW": [
+      {
+        "cat": "Krea2 NSFW",
+        "code": "K01",
+        "zh": "Krea2·NSFW 变体",
+        "desc": "多个版本",
+        "base": "未知",
+        "file": "k2nsfw_amador.safetensors",
+        "mb": 224
+      },
+      {
+        "cat": "Krea2 NSFW",
+        "code": "K02",
+        "zh": "Krea2·神秘XX",
+        "desc": "Krea2 的 NSFW 内容包",
+        "base": "Krea2",
+        "file": "[KREA_2]_Mystic_XXX.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "Krea2 NSFW",
+        "code": "K03",
+        "zh": "Krea2·NSFW 变体",
+        "desc": "多个版本",
+        "base": "未知",
+        "file": "k2nsfw_uzumix.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "Krea2 NSFW",
+        "code": "K04",
+        "zh": "DLSS 二游赛璐璐",
+        "desc": "鸣潮/终末地风，触发词 @DLSS5",
+        "base": "Krea2",
+        "file": "lora_2qing.safetensors",
+        "mb": 218
+      }
+    ],
+    "人像质感": [
+      {
+        "cat": "人像质感",
+        "code": "P01",
+        "zh": "MJ 风格滤镜",
+        "desc": "仿 Midjourney 调色",
+        "base": "未知",
+        "file": "krea2-Cc-MJ-风格滤镜.safetensors",
+        "mb": 327
+      },
+      {
+        "cat": "人像质感",
+        "code": "P02",
+        "zh": "风情万种·人像",
+        "desc": "妩媚感人像",
+        "base": "未知",
+        "file": "krea2-Cc风情万种-人像.safetensors",
+        "mb": 327
+      },
+      {
+        "cat": "人像质感",
+        "code": "P03",
+        "zh": "CC 身材",
+        "desc": "身材曲线强化",
+        "base": "未知",
+        "file": "cc_body.safetensors",
+        "mb": 224
+      },
+      {
+        "cat": "人像质感",
+        "code": "P04",
+        "zh": "CC 柔光",
+        "desc": "柔化光线",
+        "base": "未知",
+        "file": "cc_softlight.safetensors",
+        "mb": 224
+      },
+      {
+        "cat": "人像质感",
+        "code": "P05",
+        "zh": "风情万种·风格",
+        "desc": "妩媚感整体风格",
+        "base": "未知",
+        "file": "krea2-Cc风情万种-风格.safetensors",
+        "mb": 224
+      },
+      {
+        "cat": "人像质感",
+        "code": "P06",
+        "zh": "CC 综合风格",
+        "desc": "通用风格底子",
+        "base": "未知",
+        "file": "cc_style.safetensors",
+        "mb": 219
+      },
+      {
+        "cat": "人像质感",
+        "code": "P07",
+        "zh": "CC 人像",
+        "desc": "人像优化",
+        "base": "未知",
+        "file": "cc_portrait.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "人像质感",
+        "code": "P08",
+        "zh": "影视柔光",
+        "desc": "影视级柔光滤镜",
+        "base": "未知",
+        "file": "krea2-Cc-MJ-影视柔光.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "人像质感",
+        "code": "P09",
+        "zh": "天魔身材",
+        "desc": "夸张身材比例",
+        "base": "未知",
+        "file": "krea2-Cc-天魔-身材.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "人像质感",
+        "code": "P10",
+        "zh": "面部特写（Illustrious）",
+        "desc": "SDXL，faceplant 面部质感",
+        "base": "SDXL",
+        "file": "faceplant_ill_v1.0c_delice4.safetensors",
+        "mb": 163
+      },
+      {
+        "cat": "人像质感",
+        "code": "P11",
+        "zh": "3D 写实人像（SD1.5）",
+        "desc": "SD1.5，配 LEOSAM_HelloWorld 底模",
+        "base": "SD1.5",
+        "file": "sd15_3d_v1.safetensors",
+        "mb": 104
+      }
+    ],
+    "调色氛围": [
+      {
+        "cat": "调色氛围",
+        "code": "T01",
+        "zh": "极光旧梦 AURORAL",
+        "desc": "青绿调柔光氛围，参考图权重0.65",
+        "base": "Krea2",
+        "file": "krea2_aurora_nostalgia_v11.safetensors",
+        "mb": 872
+      },
+      {
+        "cat": "调色氛围",
+        "code": "T02",
+        "zh": "琥珀动画",
+        "desc": "暖金色调的动画风",
+        "base": "未知",
+        "file": "k2_amber_anime.safetensors",
+        "mb": 448
+      },
+      {
+        "cat": "调色氛围",
+        "code": "T03",
+        "zh": "krea2 hazy sunlit oil",
+        "desc": "",
+        "base": "Krea2",
+        "file": "krea2_hazy_sunlit_oil.safetensors",
+        "mb": 448
+      },
+      {
+        "cat": "调色氛围",
+        "code": "T04",
+        "zh": "krea2 moody painterly",
+        "desc": "",
+        "base": "Krea2",
+        "file": "krea2_moody_painterly.safetensors",
+        "mb": 448
+      },
+      {
+        "cat": "调色氛围",
+        "code": "T05",
+        "zh": "雨窗",
+        "desc": "雨滴玻璃质感",
+        "base": "未知",
+        "file": "krea2_rainywindow.safetensors",
+        "mb": 448
+      },
+      {
+        "cat": "调色氛围",
+        "code": "T06",
+        "zh": "krea2 turbo-美颜清纯美女v2 v1",
+        "desc": "",
+        "base": "Krea2",
+        "file": "krea2_turbo-美颜清纯美女v2_v1.safetensors",
+        "mb": 448
+      },
+      {
+        "cat": "调色氛围",
+        "code": "T07",
+        "zh": "电影感",
+        "desc": "宽银幕电影调",
+        "base": "未知",
+        "file": "k2_cinematic.safetensors",
+        "mb": 292
+      },
+      {
+        "cat": "调色氛围",
+        "code": "T08",
+        "zh": "暗调明暗法",
+        "desc": "强烈的明暗对比",
+        "base": "未知",
+        "file": "dark-chiaroscuro-nocturne-comfy.safetensors",
+        "mb": 224
+      },
+      {
+        "cat": "调色氛围",
+        "code": "T09",
+        "zh": "dark-void-luminous-flare-comfy",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "dark-void-luminous-flare-comfy.safetensors",
+        "mb": 224
+      },
+      {
+        "cat": "调色氛围",
+        "code": "T10",
+        "zh": "轻盈粉彩",
+        "desc": "浅色调、空气感",
+        "base": "未知",
+        "file": "k2_airy_pastel.safetensors",
+        "mb": 224
+      },
+      {
+        "cat": "调色氛围",
+        "code": "T11",
+        "zh": "琥珀奇幻",
+        "desc": "暖金＋奇幻氛围",
+        "base": "未知",
+        "file": "k2_amber_fantasy.safetensors",
+        "mb": 224
+      },
+      {
+        "cat": "调色氛围",
+        "code": "T12",
+        "zh": "冷蓝胶片",
+        "desc": "蓝色调胶片",
+        "base": "未知",
+        "file": "k2_blue_film.safetensors",
+        "mb": 224
+      },
+      {
+        "cat": "调色氛围",
+        "code": "T13",
+        "zh": "青橙电影调",
+        "desc": "teal & orange 配色",
+        "base": "未知",
+        "file": "k2_cyan_amber.safetensors",
+        "mb": 224
+      },
+      {
+        "cat": "调色氛围",
+        "code": "T14",
+        "zh": "暗黑奇幻",
+        "desc": "阴郁沉重的奇幻",
+        "base": "未知",
+        "file": "k2_dark_fantasy.safetensors",
+        "mb": 224
+      },
+      {
+        "cat": "调色氛围",
+        "code": "T15",
+        "zh": "黄金时刻",
+        "desc": "黄昏暖光",
+        "base": "未知",
+        "file": "k2_golden_hour.safetensors",
+        "mb": 224
+      },
+      {
+        "cat": "调色氛围",
+        "code": "T16",
+        "zh": "雾感动画",
+        "desc": "柔和朦胧",
+        "base": "未知",
+        "file": "k2_misty_anime.safetensors",
+        "mb": 224
+      },
+      {
+        "cat": "调色氛围",
+        "code": "T17",
+        "zh": "krea2 airy blush painterly",
+        "desc": "",
+        "base": "Krea2",
+        "file": "krea2_airy_blush_painterly.safetensors",
+        "mb": 224
+      },
+      {
+        "cat": "调色氛围",
+        "code": "T18",
+        "zh": "发光梦境",
+        "desc": "柔光梦幻",
+        "base": "未知",
+        "file": "luminous_dream.safetensors",
+        "mb": 224
+      },
+      {
+        "cat": "调色氛围",
+        "code": "T19",
+        "zh": "粉彩辉光",
+        "desc": "淡彩发光",
+        "base": "未知",
+        "file": "pastel_glow.safetensors",
+        "mb": 224
+      },
+      {
+        "cat": "调色氛围",
+        "code": "T20",
+        "zh": "k2 phone",
+        "desc": "",
+        "base": "Krea2",
+        "file": "k2_phone.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "调色氛围",
+        "code": "T21",
+        "zh": "超写实",
+        "desc": "照片级写实",
+        "base": "未知",
+        "file": "k2_ultra_real.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "调色氛围",
+        "code": "T22",
+        "zh": "暗笔触",
+        "desc": "厚重暗调笔刷",
+        "base": "未知",
+        "file": "krea2_darkbrush.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "调色氛围",
+        "code": "T23",
+        "zh": "复古动画",
+        "desc": "80-90 年代动画",
+        "base": "未知",
+        "file": "krea2_retroanime.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "调色氛围",
+        "code": "T24",
+        "zh": "夕阳虚焦",
+        "desc": "橙红虚化光斑",
+        "base": "未知",
+        "file": "krea2_sunsetblur.safetensors",
+        "mb": 218
+      }
+    ],
+    "猎奇血腥": [
+      {
+        "cat": "猎奇血腥",
+        "code": "G01",
+        "zh": "触手侵卵巢",
+        "desc": "触手深入",
+        "base": "SDXL",
+        "file": "tentacle ovary invasion.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "猎奇血腥",
+        "code": "G02",
+        "zh": "触手榨乳",
+        "desc": "触手挤奶",
+        "base": "SDXL",
+        "file": "tentacle-milking.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "猎奇血腥",
+        "code": "G03",
+        "zh": "触手池",
+        "desc": "容器／镜框／镜中触手",
+        "base": "SDXL",
+        "file": "tentacle_tank_container_picture_frame_mirror.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "猎奇血腥",
+        "code": "G04",
+        "zh": "子宫脱·重度",
+        "desc": "子宫和肛门脱出",
+        "base": "SDXL",
+        "file": "hentai-prolapse-uterine-and-anus-hard-core-gemuodou-gemuo-pony-il-xl.safetensors",
+        "mb": 109
+      },
+      {
+        "cat": "猎奇血腥",
+        "code": "G05",
+        "zh": "邪神恐怖",
+        "desc": "克苏鲁系",
+        "base": "SD1.5",
+        "file": "dark-fantasy-eldritch-horror-flux-il-sdxl-sd1.5.safetensors",
+        "mb": 82
+      },
+      {
+        "cat": "猎奇血腥",
+        "code": "G06",
+        "zh": "宫颈脱",
+        "desc": "宫颈脱出",
+        "base": "SDXL",
+        "file": "子宮脱_cervix prolapse(SD,ill,pony).safetensors",
+        "mb": 61
+      },
+      {
+        "cat": "猎奇血腥",
+        "code": "G07",
+        "zh": "触手吊起",
+        "desc": "被触手悬吊",
+        "base": "SDXL",
+        "file": "tentacle-hanging-girl.safetensors",
+        "mb": 60
+      },
+      {
+        "cat": "猎奇血腥",
+        "code": "G08",
+        "zh": "触手举起",
+        "desc": "被触手托举",
+        "base": "SDXL",
+        "file": "tentacles lift up girl.safetensors",
+        "mb": 58
+      },
+      {
+        "cat": "猎奇血腥",
+        "code": "G09",
+        "zh": "触手吸乳",
+        "desc": "触手吸吮胸部",
+        "base": "SDXL",
+        "file": "tentacles_breast_sucking.safetensors",
+        "mb": 55
+      },
+      {
+        "cat": "猎奇血腥",
+        "code": "G10",
+        "zh": "监控恐怖",
+        "desc": "监控画质惊悚感",
+        "base": "Flux",
+        "file": "horror-cctv-flux-sdxl-pony.safetensors",
+        "mb": 18
+      },
+      {
+        "cat": "猎奇血腥",
+        "code": "G11",
+        "zh": "恐怖怪物",
+        "desc": "怪物形态",
+        "base": "Flux",
+        "file": "horror-monster-flux-sdxl-pony.safetensors",
+        "mb": 18
+      }
+    ],
+    "手办娃娃": [
+      {
+        "cat": "手办娃娃",
+        "code": "F01",
+        "zh": "Mozudoll 软胶娃娃",
+        "desc": "PVC 软胶质感 + Q版比例。触发词 cheeky (mozudoll)，权重1.2，CFG只给2",
+        "base": "Illustrious",
+        "file": "mozudoll.safetensors",
+        "mb": 325
+      },
+      {
+        "cat": "手办娃娃",
+        "code": "F02",
+        "zh": "BJD 娃娃风格",
+        "desc": "树脂球关节，触发词 dollstyle，CFG3.0",
+        "base": "Illustrious",
+        "file": "dollstyle.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "手办娃娃",
+        "code": "F03",
+        "zh": "硅胶人偶 Doll3",
+        "desc": "树脂质感/通透皮肤",
+        "base": "Illustrious",
+        "file": "siliconDoll3_v1.safetensors",
+        "mb": 218
+      },
+      {
+        "cat": "手办娃娃",
+        "code": "F04",
+        "zh": "关节娃娃 Noob",
+        "desc": "mdd 球关节，触发词 doll，须 Euler a",
+        "base": "SDXL",
+        "file": "updated_doll-noob-000014.safetensors",
+        "mb": 109
+      }
+    ],
+    "编辑模型": [
+      {
+        "cat": "编辑模型",
+        "code": "Q01",
+        "zh": "minimax h3 ref2v turbo 4step v0.1 comfyui bf16",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+        "mb": 1866
+      },
+      {
+        "cat": "编辑模型",
+        "code": "Q02",
+        "zh": "krea2 general edit v2",
+        "desc": "",
+        "base": "Krea2",
+        "file": "krea2_general_edit_v2.safetensors",
+        "mb": 1744
+      },
+      {
+        "cat": "编辑模型",
+        "code": "Q03",
+        "zh": "id edit v2",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "id_edit_v2.safetensors",
+        "mb": 872
+      },
+      {
+        "cat": "编辑模型",
+        "code": "Q04",
+        "zh": "moss edit",
+        "desc": "",
+        "base": "Illustrious",
+        "file": "moss_edit.safetensors",
+        "mb": 284
+      }
+    ]
+  }
+}

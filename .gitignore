@@ -1,0 +1,28 @@
+# 模型权重（体积太大，不入库）
+*.safetensors
+*.ckpt
+*.gguf
+*.pt
+*.bin
+*.pth
+
+# 输出图（参考图已精选放入 samples/）
+output/
+outputs/
+ComfyOutput/
+
+# 临时文件
+__pycache__/
+*.pyc
+*.log
+tmp/
+temp/
+
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器
+.vscode/
+.idea/
